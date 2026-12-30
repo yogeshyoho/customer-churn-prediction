@@ -1,0 +1,3 @@
+Model,CV ROC-AUC
+Tuned Logistic Regression,0.8460541382501778
+Tuned XGBoost,0.8420052927673224
